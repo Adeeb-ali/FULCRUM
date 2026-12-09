@@ -1,0 +1,3 @@
+# only to re-train the models or run the baselines (training/, baselines/)
+-r requirements.txt
+torch>=2.0

@@ -1,0 +1,12 @@
+[22:59:59] 1/6  preparing TEST_dirty_music.wav on the PC
+     TEST_dirty_music.wav: sound only, 15.0 s, model: music -> jobs/TEST_dirty_music/
+[22:59:59] 2/6  sending code, models and the job to the board  (expected cleaning time about 1 min)
+[23:00:08] 3/6  cleaning on the FPGA (picture: TME;  sound: BFU + SFU + TME)
+     JOB TEST_dirty_music: 0 frames (quality picture model), sound with the music model
+[23:01:37] 4/6  bringing the results back
+[23:01:42] 5/6  building the cleaned files
+[23:01:45] 6/6  done. Saved next to your file and in ~/Desktop/Fulcrum_cleaned:
+     TEST_dirty_music_sound_BEFORE.wav
+     TEST_dirty_music_sound_AFTER_FULCRUM.wav
+     TEST_dirty_music_BEFORE_then_AFTER_10s.wav
+     sound: 15.0 s cleaned in 19 s (0.8x real time), TME network bit-exact: True

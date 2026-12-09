@@ -1,0 +1,18 @@
+[22:34:04] 1/6  preparing TEST_short_dirty_video.mkv on the PC
+     TEST_short_dirty_video.mkv: 90 frames 640x360 (3.0 s at 30 fps), picture model: quality, sound: voice -> jobs/TEST_short_dirty_video/
+[22:34:05] 2/6  sending code, models and the job to the board  (expected cleaning time about 22 min)
+[22:34:16] 3/6  cleaning on the FPGA (picture: TME;  sound: BFU + SFU + TME)
+     SOUND 3.0 s cleaned in 2.0 s (1.52x real time)  TME network == numpy: True  FPGA vs all-numpy: 42.2 dB
+       frame   25/90  TME == numpy 1/1  18.70 s/frame  (about 20 min left)
+       frame   50/90  TME == numpy 1/1  15.72 s/frame  (about 10 min left)
+       frame   75/90  TME == numpy 1/1  14.72 s/frame  (about 4 min left)
+[22:56:11] 4/6  bringing the results back
+[22:56:20] 5/6  building the cleaned files
+[22:56:28] 6/6  done. Saved next to your file and in ~/Desktop/Fulcrum_cleaned:
+     TEST_short_dirty_video_ORIGINAL.webm
+     TEST_short_dirty_video_CLEANED_on_FULCRUM.webm
+     TEST_short_dirty_video_BEFORE_AFTER.webm
+     TEST_short_dirty_video_sound_BEFORE.wav
+     TEST_short_dirty_video_sound_AFTER_FULCRUM.wav
+     sound: 3.0 s cleaned in 2 s (1.5x real time), TME network bit-exact: True
+     picture: 90 frames, 14.4 s/frame, TME == numpy on 1/1 checked frames

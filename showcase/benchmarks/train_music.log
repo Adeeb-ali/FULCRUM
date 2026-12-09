@@ -1,0 +1,23 @@
+training/train_audio.py:30: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = wavfile.read(p)
+voice clips: 399 train / 100 test;  noise clips: 1677 train / 400 test (ESC-50 fold 5)
+training frames: 1002000  (66 s to build)
+  epoch  0  loss 0.06265  (72 s)
+  epoch  1  loss 0.05194  (75 s)
+  epoch  2  loss 0.04758  (79 s)
+  epoch  3  loss 0.04493  (83 s)
+  epoch  4  loss 0.04301  (87 s)
+  epoch  5  loss 0.04149  (90 s)
+  epoch  6  loss 0.04031  (94 s)
+  epoch  7  loss 0.03938  (98 s)
+  epoch  8  loss 0.03854  (102 s)
+  epoch  9  loss 0.03789  (105 s)
+  epoch 10  loss 0.03736  (109 s)
+  epoch 11  loss 0.03692  (113 s)
+  epoch 12  loss 0.03661  (117 s)
+  epoch 13  loss 0.03641  (120 s)
+  epoch 14  loss 0.03630  (124 s)
+  input SNR  -5 dB: noisy  -4.97 dB -> cleaned float  -1.10 dB, INT8  -1.11 dB
+  input SNR   0 dB: noisy   0.00 dB -> cleaned float   2.07 dB, INT8   2.06 dB
+  input SNR   5 dB: noisy   4.99 dB -> cleaned float   7.31 dB, INT8   7.31 dB
+  input SNR  10 dB: noisy  10.00 dB -> cleaned float  11.42 dB, INT8  11.42 dB

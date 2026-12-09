@@ -1,0 +1,42 @@
+[01:31:43] ===== file 1 of 3: TEST_dirty_photo.png
+[01:31:43] 1/6  preparing TEST_dirty_photo.png on the PC
+     TEST_dirty_photo.png: photo 481x321 (colour + brightness cleaned by the AI) -> jobs/TEST_dirty_photo/
+[01:31:43] 2/6  sending code, models and the job to the board  (expected cleaning time about 1 min)
+[01:31:52] 3/6  cleaning on the FPGA (picture: TME;  sound: BFU + SFU + TME)
+       brightness   cleaned  (1/3, 10 s so far, about 20 s left)
+       red colour   cleaned  (3/3, 30 s so far, about 0 s left)
+[01:32:59] 4/6  bringing the results back
+[01:33:04] 5/6  building the cleaned files
+[01:33:06] 6/6  done. Saved next to your file and in ~/Desktop/Fulcrum_cleaned:
+     TEST_dirty_photo_CLEANED_on_FULCRUM.png
+     TEST_dirty_photo_BEFORE_AFTER.png
+     photo: 496x322, 30 s on the TME, TME == numpy: True
+[01:33:06] ===== file 2 of 3: TEST_dirty_photo_big.jpg
+[01:33:06] 1/6  preparing TEST_dirty_photo_big.jpg on the PC
+     TEST_dirty_photo_big.jpg: photo 1280x720 (colour + brightness cleaned by the AI) -> jobs/TEST_dirty_photo_big/
+[01:33:06] 2/6  sending code, models and the job to the board  (expected cleaning time about 3 min)
+[01:33:15] 3/6  cleaning on the FPGA (picture: TME;  sound: BFU + SFU + TME)
+     JOB TEST_dirty_photo_big: 3 frames (quality picture model), no sound
+       brightness   cleaned  (1/3, 58 s so far, about 115 s left)
+       blue colour  cleaned  (2/3, 115 s so far, about 58 s left)
+       red colour   cleaned  (3/3, 173 s so far, about 0 s left)
+[01:37:18] 4/6  bringing the results back
+[01:37:23] 5/6  building the cleaned files
+[01:37:26] 6/6  done. Saved next to your file and in ~/Desktop/Fulcrum_cleaned:
+     TEST_dirty_photo_big_CLEANED_on_FULCRUM.png
+     TEST_dirty_photo_big_BEFORE_AFTER.png
+     photo: 1280x720, 173 s on the TME, TME == numpy: True
+[01:37:26] ===== file 3 of 3: TEST_dirty_voice.wav
+[01:37:26] 1/6  preparing TEST_dirty_voice.wav on the PC
+     TEST_dirty_voice.wav: sound only, 10.0 s, model: voice -> jobs/TEST_dirty_voice/
+[01:37:26] 2/6  sending code, models and the job to the board  (expected cleaning time about 1 min)
+[01:37:35] 3/6  cleaning on the FPGA (picture: TME;  sound: BFU + SFU + TME)
+     JOB TEST_dirty_voice: 0 frames (quality picture model), sound with the voice model
+[01:38:20] 4/6  bringing the results back
+[01:38:25] 5/6  building the cleaned files
+[01:38:27] 6/6  done. Saved next to your file and in ~/Desktop/Fulcrum_cleaned:
+     TEST_dirty_voice_sound_BEFORE.wav
+     TEST_dirty_voice_sound_AFTER_FULCRUM.wav
+     TEST_dirty_voice_BEFORE_then_AFTER_10s.wav
+     sound: 10.0 s cleaned in 7 s (1.5x real time), TME network bit-exact: True
+     voice correction applied: rumble/hum cut below 80 Hz, steady speaking level, soft peak limit

@@ -1,0 +1,10 @@
+Voice model (models/voice_int8.npz, INT8, gain floor 0.08) - fair score: the same 100 never-heard Speech Commands
+test words, each mixed with a never-heard ESC-50 fold-5 noise, at every input SNR.  SI-SDR in dB, higher is better.
+(training/eval_voice.py)
+
+input SNR   noisy    cleaned   gain
+  -5 dB     -5.01     -2.64   +2.37
+   0 dB     -0.01      3.70   +3.71
+   5 dB      5.00      9.43   +4.43
+  10 dB     10.00     13.89   +3.89
+  20 dB     20.00     20.06   +0.06   (clean speech is left almost untouched)

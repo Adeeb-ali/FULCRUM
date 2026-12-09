@@ -1,0 +1,6 @@
+# PC side (the board needs nothing extra: PYNQ image with Python 3.6+ and numpy is enough)
+numpy>=1.21
+scipy>=1.7
+pillow>=9.0
+imageio-ffmpeg>=0.4.7     # brings its own ffmpeg binary
+pexpect>=4.8              # ssh/scp to the board with a password

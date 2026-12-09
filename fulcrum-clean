@@ -1,0 +1,6 @@
+#!/bin/sh
+# fulcrum-clean - clean dirty videos, photos, voice and music with the AI on the Fulcrum FPGA.   ./fulcrum-clean --help
+# Uses .venv/bin/python if you made the virtual environment (see README), otherwise python3.
+ROOT="$(dirname "$(readlink -f "$0")")"
+PY="$ROOT/.venv/bin/python"; [ -x "$PY" ] || PY=python3
+exec "$PY" "$ROOT/cleaner/cli.py" "$@"

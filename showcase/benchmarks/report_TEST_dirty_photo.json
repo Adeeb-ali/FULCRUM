@@ -1,0 +1,20 @@
+{
+ "job": "TEST_dirty_photo",
+ "audio_model": null,
+ "video_model": "quality",
+ "image": {
+  "w": 496,
+  "h": 322,
+  "time": 29.912549257278442,
+  "tme_busy": 12.646628141403198,
+  "tme_exact": true
+ },
+ "scores": {
+  "photo_psnr_dirty": 22.213174024090726,
+  "photo_psnr_cleaned": 31.45541208664806
+ },
+ "outputs": [
+  "tests/generated/TEST_dirty_photo_CLEANED_on_FULCRUM.png",
+  "tests/generated/TEST_dirty_photo_BEFORE_AFTER.png"
+ ]
+}

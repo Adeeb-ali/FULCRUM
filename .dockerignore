@@ -1,0 +1,10 @@
+.git
+.venv
+jobs
+data
+tests/generated
+baselines/downloads
+showcase
+**/__pycache__
+.env
+.fulcrum_jobs

@@ -1,0 +1,24 @@
+{
+ "job": "TEST_dirty_music",
+ "audio_model": "music",
+ "video_model": null,
+ "voice": {
+  "seconds": 15.0,
+  "time": 19.49840998649597,
+  "real_time_x": 0.7692934967717142,
+  "fs": 32000,
+  "tme_network_exact": true,
+  "match_vs_numpy_db": 44.913676357713896,
+  "busy": {
+   "tme": 0.6154496669769287,
+   "bfu": 0.838491678237915,
+   "sfu": 0.009269952774047852
+  }
+ },
+ "scores": {},
+ "outputs": [
+  "tests/generated/TEST_dirty_music_sound_BEFORE.wav",
+  "tests/generated/TEST_dirty_music_sound_AFTER_FULCRUM.wav",
+  "tests/generated/TEST_dirty_music_BEFORE_then_AFTER_10s.wav"
+ ]
+}

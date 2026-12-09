@@ -1,0 +1,29 @@
+{
+ "job": "TEST",
+ "voice": {
+  "seconds": 10.0,
+  "time": 6.637394189834595,
+  "real_time_x": 1.5066153544587355,
+  "tme_network_exact": true,
+  "match_vs_numpy_db": 45.72008364380758,
+  "busy": {
+   "tme": 0.20693349838256836,
+   "bfu": 0.2793712615966797,
+   "sfu": 0.0031585693359375
+  }
+ },
+ "video": {
+  "frames": 300,
+  "time": 1347.5428252220154,
+  "s_per_frame": 4.491809417406718,
+  "tme_busy_per_frame": 1.0486082061131796,
+  "tme_exact": 20,
+  "tme_checked": 20
+ },
+ "scores": {
+  "video_psnr_noisy": 25.686834216659886,
+  "video_psnr_cleaned": 29.504687578749337,
+  "voice_snr_noisy": 0.021666119836122134,
+  "voice_snr_cleaned": 5.013519530878589
+ }
+}

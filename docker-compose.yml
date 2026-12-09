@@ -1,0 +1,15 @@
+# docker compose run --rm cleaner --check
+# docker compose run --rm cleaner "my video.mp4"        (files inside this folder)
+services:
+  cleaner:
+    build: .
+    image: fulcrum-ai-cleaner
+    network_mode: host                 # reach the board like the PC does (Linux)
+    volumes:
+      - ./:/work
+    environment:
+      FULCRUM_BOARD: ${FULCRUM_BOARD:-xilinx@192.168.2.99}
+      FULCRUM_BOARD_PASSWORD: ${FULCRUM_BOARD_PASSWORD:-xilinx}
+      FULCRUM_BOARD_DIR: ${FULCRUM_BOARD_DIR:-/home/xilinx/fulcrum-ai-cleaner}
+    stdin_open: true
+    tty: true

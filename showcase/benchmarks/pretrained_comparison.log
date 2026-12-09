@@ -1,0 +1,10 @@
+PICTURE  TEST video (30 frames): noisy 25.69 | ours on FPGA 29.48 | FFDNet 31.26 dB   (noise estimate 13.9)
+PICTURE  BSDS sigma 10 (50 photos): noisy 28.19 | ours 29.38 | FFDNet 33.37 (told the true noise: 33.63) dB
+PICTURE  BSDS sigma 20 (50 photos): noisy 22.25 | ours 27.67 | FFDNet 29.94 (told the true noise: 29.98) dB
+PICTURE  BSDS sigma 30 (50 photos): noisy 18.86 | ours 25.61 | FFDNet 27.97 (told the true noise: 27.97) dB
+VOICE    TEST (0 dB, vacuum + rain): noisy 0.02 | ours on FPGA 5.01 | RNNoise 8.31 dB
+training/train_audio.py:25: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = wavfile.read(p)
+VOICE    100 clips at  0 dB: noisy -0.01 | ours 5.16 | RNNoise 6.05 dB
+VOICE    100 clips at  5 dB: noisy 5.00 | ours 9.68 | RNNoise 7.77 dB
+VOICE    100 clips at 10 dB: noisy 10.00 | ours 13.80 | RNNoise 8.83 dB

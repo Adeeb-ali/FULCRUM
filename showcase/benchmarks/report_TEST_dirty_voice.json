@@ -1,0 +1,27 @@
+{
+ "job": "TEST_dirty_voice",
+ "audio_model": "voice",
+ "video_model": null,
+ "voice": {
+  "seconds": 10.0,
+  "time": 6.56621241569519,
+  "real_time_x": 1.522947989939686,
+  "fs": 16000,
+  "tme_network_exact": true,
+  "match_vs_numpy_db": 48.593993480436225,
+  "busy": {
+   "tme": 0.20694637298583984,
+   "bfu": 0.2809441089630127,
+   "sfu": 0.0031414031982421875
+  }
+ },
+ "scores": {
+  "voice_snr_noisy": 3.4754891907860017,
+  "voice_snr_cleaned": 8.294004435244197
+ },
+ "outputs": [
+  "tests/generated/TEST_dirty_voice_sound_BEFORE.wav",
+  "tests/generated/TEST_dirty_voice_sound_AFTER_FULCRUM.wav",
+  "tests/generated/TEST_dirty_voice_BEFORE_then_AFTER_10s.wav"
+ ]
+}

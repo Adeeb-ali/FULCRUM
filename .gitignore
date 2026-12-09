@@ -1,0 +1,19 @@
+# work folders and generated files
+jobs/
+.fulcrum_jobs/
+tests/generated/
+baselines/downloads/
+data/*
+!data/README.md
+.venv/
+__pycache__/
+*.pyc
+# results written next to inputs in samples/
+samples/*_ORIGINAL.*
+samples/*_CLEANED_on_FULCRUM.*
+samples/*_BEFORE_AFTER.*
+samples/*_sound_BEFORE.wav
+samples/*_sound_AFTER_FULCRUM.wav
+samples/*_BEFORE_then_AFTER_10s.wav
+!data/get_data.sh
+.env
