@@ -58,7 +58,27 @@ object list under it; `REPORT.md` has both.
 
 ### On the board
 
-*(filled in by the board run: latency of every step, FPGA vs ARM-only, bit-exact check, overlay switch time)*
+PYNQ-Z2, 24 ExDark test photos (2 per class), median per photo
+([full report](results/board_exdark24_REPORT.md)):
+
+| step | runs on | time | ARM-only (no FPGA) |
+| --- | --- | ---: | ---: |
+| 1 brighten (Zero-DCE++) | Fulcrum FPGA (TME) | 6.8 s | 8.5 s |
+| 2 clean (Fulcrum cleaner) | Fulcrum FPGA (TME) | 6.7 s | 20.3 s |
+| 3 detect (YOLOX-nano) | Fulcrum FPGA (TME) | 13.1 s | 16.8 s |
+| switch FPGA to TinyChat and back | | 0.42 s + 0.33 s | |
+| 4 describe (SmolLM2-135M) | TinyChat FPGA | 8.2 s (12.7 tok/s) | |
+| 5 speak (Piper) | PC | about 1.5 s | |
+| **whole chain** | | **36 s** | |
+
+- **FPGA == ARM numpy, bit for bit: True.** Every brightened, cleaned and detected value is identical.
+- The LLM text from the FPGA is the same, token for token, as the TinyChat golden model on the PC.
+- The detector found objects in 18 of the 24 photos.
+- The FPGA vision is 1.7x faster than the ARM alone (26.6 s vs 45.6 s). On the board, the TME does about 5 s of
+  the vision work. The rest is ARM numpy around it: int64 requantisation and SiLU tables on a 32-bit CPU (about
+  9 s), im2col and moving data. Moving requantisation into the TME hardware is the next speed step.
+- TinyChat load (bitstream + 172 MB weights) takes 11 s once; after that, a switch between the two FPGA designs
+  takes under half a second.
 
 ## How to run
 

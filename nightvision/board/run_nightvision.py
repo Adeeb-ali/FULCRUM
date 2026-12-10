@@ -72,7 +72,7 @@ class TMEmm(object):
             if t.ret() != 0:
                 raise RuntimeError('TME returned %d' % t.ret())
             from_dev(t.c)
-            out[p0:p0 + m] = np.array(t.c[:mp * N]).reshape(mp, N)[:m]
+            out[p0:p0 + m] = t.c[:m * N].reshape(m, N)          # straight from the buffer, no extra copy
             self.calls += 1
         return out
 

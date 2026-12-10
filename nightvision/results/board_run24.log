@@ -1,0 +1,111 @@
+[10:44:18] 1/5  preparing 24 photo(s)
+[10:44:19] 2/5  sending code, models and 24 photo(s) to the board
+[10:44:28] 3/5  on the FPGA: Fulcrum (brighten, clean, detect) -> TinyChat (describe)
+     
+     xilinx@192.168.2.99's p 
+     06:23:42 PHASE 1  Fulcrum FPGA: brighten (Zero-DCE++) -> clean (Fulcrum cleaner) -> detect (YOLOX-nano)
+     06:24:15   photo 1/24 Bicycle_2015_00483.jpg       brighten 6.35 s  clean 6.28 s  detect 13.80 s   -> three bicycles on the left
+     06:24:40   photo 2/24 Bicycle_2015_00643.jpg       brighten 6.45 s  clean 6.39 s  detect 12.47 s   -> a bicycle on the left
+     06:25:06   photo 3/24 Boat_2015_01130.jpg          brighten 6.47 s  clean 6.47 s  detect 13.40 s   -> a boat on the left
+     06:25:31   photo 4/24 Boat_2015_01255.jpg          brighten 6.06 s  clean 6.10 s  detect 12.70 s   -> a boat in the middle
+     06:25:56   photo 5/24 Bottle_2015_01744.jpg        brighten 5.99 s  clean 6.11 s  detect 12.76 s   -> a bottle on the right, a person on the left and a traffic light in the middle
+     06:26:25   photo 6/24 Bottle_2015_01750.jpg        brighten 7.24 s  clean 7.23 s  detect 13.76 s   -> nothing found
+     06:26:42   photo 7/24 Bus_2015_02347.jpg           brighten 2.11 s  clean 1.92 s  detect 12.79 s   -> nothing found
+     06:27:09   photo 8/24 Bus_2015_02384.jpg           brighten 7.37 s  clean 7.07 s  detect 13.04 s   -> a bus in the middle
+     06:27:37   photo 9/24 Car_2015_02830.jpg           brighten 7.59 s  clean 7.13 s  detect 13.08 s   -> a car on the right
+     06:28:05   photo 10/24 Car_2015_02899.jpg           brighten 7.48 s  clean 7.22 s  detect 13.06 s   -> two cars across the picture
+     06:28:32   photo 11/24 Cat_2015_03471.jpg           brighten 7.09 s  clean 6.83 s  detect 13.24 s   -> a cat in the middle
+     06:28:56   photo 12/24 Cat_2015_03740.png           brighten 5.52 s  clean 5.08 s  detect 13.03 s   -> nothing found
+     06:29:24   photo 13/24 Chair_2015_04306.jpg         brighten 7.48 s  clean 7.18 s  detect 13.08 s   -> a chair in the middle
+     06:29:45   photo 14/24 Chair_2015_04409.png         brighten 3.96 s  clean 3.77 s  detect 13.16 s   -> nothing found
+     06:30:10   photo 15/24 Cup_2015_04829.jpg           brighten 6.19 s  clean 6.19 s  detect 13.06 s   -> five people across the picture, a dining table in the middle and a chair on the left
+     06:30:36   photo 16/24 Cup_2015_04852.JPEG          brighten 6.24 s  clean 6.11 s  detect 13.05 s   -> a wine glass in the middle
+     06:31:04   photo 17/24 Dog_2015_05388.jpg           brighten 7.55 s  clean 7.32 s  detect 13.15 s   -> nothing found
+     06:31:32   photo 18/24 Dog_2015_05566.jpg           brighten 7.54 s  clean 7.16 s  detect 13.09 s   -> a dog in the middle and a person on the left
+     06:32:00   photo 19/24 Motorbike_2015_06153.JPEG    brighten 7.58 s  clean 7.17 s  detect 13.29 s   -> three motorcycles across the picture and two bicycles across the picture
+     06:32:21   photo 20/24 Motorbike_2015_06198.png     brighten 4.14 s  clean 3.62 s  detect 13.08 s   -> a car on the left and a person on the left
+     06:32:49   photo 21/24 People_2015_06669.JPEG       brighten 7.57 s  clean 7.08 s  detect 13.21 s   -> two people across the picture
+     06:33:16   photo 22/24 People_2015_06707.jpg        brighten 7.66 s  clean 7.06 s  detect 13.10 s   -> a person in the middle
+     06:33:45   photo 23/24 Table_2015_07306.png         brighten 7.91 s  clean 7.56 s  detect 13.14 s   -> nothing found
+     06:34:09   photo 24/24 Table_2015_07322.png         brighten 5.52 s  clean 4.89 s  detect 13.09 s   -> two people across the picture
+     06:34:18 CHECK    photo 1 again, every product with numpy on the ARM (no FPGA)
+     06:35:03   FPGA == ARM numpy, bit for bit: True   (ARM-only times: brighten 8.5 s, clean 20.3 s, detect 16.8 s)
+     06:35:03 PHASE 2  TinyChat-Z2 FPGA: SmolLM2-135M writes the description (whole token step on the FPGA)
+     06:35:14   TinyChat ready (11.1 s: overlay + 172 MB weights)
+     06:35:23   Bicycle_2015_00483.jpg   describe  58 tokens, 12.4 tok/s: As the sun sets, the three bicycles on the left are a stark contrast to the warm
+     06:35:27   Bicycle_2015_00483.jpg   faithful  15 tokens, 13.1 tok/s: In this night, I can see three bicycles on the left.
+     06:35:34   Bicycle_2015_00643.jpg   describe  60 tokens, 12.6 tok/s: As the sun sets, a lone bicycle drifts lazily along the winding road, its tires 
+     06:35:38   Bicycle_2015_00643.jpg   faithful  15 tokens, 13.3 tok/s: In this night, I can see a bicycle on the left.
+     06:35:45   Boat_2015_01130.jpg      describe  69 tokens, 12.3 tok/s: As the boat slips smoothly into the darkness, the stars begin to twinkle like di
+     06:35:49   Boat_2015_01130.jpg      faithful  15 tokens, 12.8 tok/s: In this night, I can see a boat on the left.
+     06:35:58   Boat_2015_01255.jpg      describe  80 tokens, 12.1 tok/s: As the boat slips beneath the waves, the stars begin to twinkle like diamonds in
+     06:36:02   Boat_2015_01255.jpg      faithful  15 tokens, 13.4 tok/s: In this night, I can see a boat in the middle.
+     06:36:10   Bottle_2015_01744.jpg    describe  64 tokens, 12.5 tok/s: As the night air fills the small café, a lone figure stands at the edge of the b
+     06:36:16   Bottle_2015_01744.jpg    faithful  29 tokens, 12.8 tok/s: In this night, I can see a bottle on the right, a person on the left, and a traf
+     06:36:24   Bottle_2015_01750.jpg    describe  78 tokens, 12.4 tok/s: In a dimly lit alleyway, a lone figure stands frozen, their eyes fixed on the da
+     06:36:28   Bottle_2015_01750.jpg    faithful  12 tokens, 13.4 tok/s: In this night, I can see nothing clear.
+     06:36:36   Bus_2015_02347.jpg       describe  78 tokens, 12.3 tok/s: In a dimly lit alleyway, a lone figure stands frozen, their eyes fixed on the da
+     06:36:40   Bus_2015_02347.jpg       faithful  12 tokens, 12.8 tok/s: In this night, I can see nothing clear.
+     06:36:48   Bus_2015_02384.jpg       describe  80 tokens, 12.2 tok/s: As the bus drifts through the night, the stars twinkle like diamonds in the dark
+     06:36:52   Bus_2015_02384.jpg       faithful  14 tokens, 13.3 tok/s: In this night, a bus is seen in the middle.
+     06:37:00   Car_2015_02830.jpg       describe  73 tokens, 12.4 tok/s: As the car pulls into the parking lot, the driver's eyes adjust to the dim light
+     06:37:04   Car_2015_02830.jpg       faithful  15 tokens, 13.2 tok/s: In this night, I can see a car on the right.
+     06:37:12   Car_2015_02899.jpg       describe  76 tokens, 12.2 tok/s: As the two cars zip across the city, the sky is painted with hues of orange and 
+     06:37:16   Car_2015_02899.jpg       faithful  15 tokens, 12.5 tok/s: In this night, I can see two cars across the picture.
+     06:37:24   Cat_2015_03471.jpg       describe  80 tokens, 12.1 tok/s: As the moon rises over the city, a cat stirs in the middle of the night, its fur
+     06:37:28   Cat_2015_03471.jpg       faithful  15 tokens, 13.2 tok/s: In this night, I can see a cat in the middle.
+     06:37:37   Cat_2015_03740.png       describe  78 tokens, 12.3 tok/s: In a dimly lit alleyway, a lone figure stands frozen, their eyes fixed on the da
+     06:37:40   Cat_2015_03740.png       faithful  12 tokens, 13.6 tok/s: In this night, I can see nothing clear.
+     06:37:46   Chair_2015_04306.jpg     describe  53 tokens, 12.2 tok/s: As the sun sets, a lone figure sits in a chair, their eyes fixed on the stars ab
+     06:37:50   Chair_2015_04306.jpg     faithful  15 tokens, 12.8 tok/s: In this night, I can see a chair in the middle.
+     06:37:58   Chair_2015_04409.png     describe  78 tokens, 12.3 tok/s: In a dimly lit alleyway, a lone figure stands frozen, their eyes fixed on the da
+     06:38:02   Chair_2015_04409.png     faithful  12 tokens, 13.6 tok/s: In this night, I can see nothing clear.
+     06:38:11   Cup_2015_04829.jpg       describe  80 tokens, 12.1 tok/s: In a dimly lit, dimly lit, dimly lit, dimly lit, dimly lit, dimly lit, dimly lit
+     06:38:18   Cup_2015_04829.jpg       faithful  30 tokens, 12.9 tok/s: In this night photo, I can see five people across the picture, a dining table in
+     06:38:24   Cup_2015_04852.JPEG      describe  52 tokens, 12.7 tok/s: In the dimly lit evening, a lone wine glass sits atop a small wooden table, its 
+     06:38:28   Cup_2015_04852.JPEG      faithful  16 tokens, 13.3 tok/s: In this night, I can see a wine glass in the middle.
+     06:38:36   Dog_2015_05388.jpg       describe  78 tokens, 12.3 tok/s: In a dimly lit alleyway, a lone figure stands frozen, their eyes fixed on the da
+     06:38:40   Dog_2015_05388.jpg       faithful  12 tokens, 13.1 tok/s: In this night, I can see nothing clear.
+     06:38:49   Dog_2015_05566.jpg       describe  80 tokens, 12.1 tok/s: As the sun dipped below the horizon, casting a warm glow over the sleepy town, a
+     06:38:54   Dog_2015_05566.jpg       faithful  18 tokens, 13.0 tok/s: In this night, I can see a dog and a person on the left.
+     06:39:00   Motorbike_2015_06153.JPE describe  46 tokens, 12.7 tok/s: In a dark, stormy night, three motorcycles glide across the picture, their motor
+     06:39:04   Motorbike_2015_06153.JPE faithful  18 tokens, 13.0 tok/s: In this night, I can see three motorcycles and two bicycles across the picture.
+     06:39:10   Motorbike_2015_06198.png describe  47 tokens, 12.4 tok/s: As the car pulls into the parking lot, the driver's eyes scan the road, taking i
+     06:39:15   Motorbike_2015_06198.png faithful  21 tokens, 12.7 tok/s: In this night, I can see a car on the left and a person on the left.
+     06:39:24   People_2015_06669.JPEG   describe  80 tokens, 12.2 tok/s: As the sun sets, the two people in the picture are both asleep, their faces a st
+     06:39:28   People_2015_06669.JPEG   faithful  15 tokens, 13.3 tok/s: In this night, I can see two people across the picture.
+     06:39:34   People_2015_06707.jpg    describe  57 tokens, 12.4 tok/s: As the night air clings to the person's skin, a warm glow emanates from the room
+     06:39:38   People_2015_06707.jpg    faithful  15 tokens, 12.7 tok/s: In this night, I can see a person in the middle.
+     06:39:47   Table_2015_07306.png     describe  78 tokens, 12.3 tok/s: In a dimly lit alleyway, a lone figure stands frozen, their eyes fixed on the da
+     06:39:50   Table_2015_07306.png     faithful  12 tokens, 13.6 tok/s: In this night, I can see nothing clear.
+     06:39:59   Table_2015_07322.png     describe  80 tokens, 12.1 tok/s: As the sun sets, the two people in the picture are both asleep, their faces a st
+     06:40:03   Table_2015_07322.png     faithful  15 tokens, 13.4 tok/s: In this night, I can see two people across the picture.
+     06:40:03 PHASE 3  overlay switch timing
+     06:40:05   Fulcrum -> TinyChat 0.42 s,  TinyChat -> Fulcrum 0.33 s
+     DONE
+[11:01:06] 4/5  speech, result cards, demo video
+[11:06:16] 5/5  done: /home/deer/FPGA_project/fulcrum-ai-cleaner/nightvision/results/local_board_exdark24
+     Bicycle_2015_00483.jpg         As the sun sets, the three bicycles on the left are a stark contrast to the warm glow of the city sk
+     Bicycle_2015_00643.jpg         As the sun sets, a lone bicycle drifts lazily along the winding road, its tires creaking softly in t
+     Boat_2015_01130.jpg            As the boat slips smoothly into the darkness, the stars begin to twinkle like diamonds in the sky, c
+     Boat_2015_01255.jpg            As the boat slips beneath the waves, the stars begin to twinkle like diamonds in the darkening sky, 
+     Bottle_2015_01744.jpg          As the night air fills the small café, a lone figure stands at the edge of the bar, sipping a cold c
+     Bottle_2015_01750.jpg          In a dimly lit alleyway, a lone figure stands frozen, their eyes fixed on the darkness, as if lost i
+     Bus_2015_02347.jpg             In a dimly lit alleyway, a lone figure stands frozen, their eyes fixed on the darkness, as if lost i
+     Bus_2015_02384.jpg             As the bus drifts through the night, the stars twinkle like diamonds in the dark sky, casting an eth
+     Car_2015_02830.jpg             As the car pulls into the parking lot, the driver's eyes adjust to the dim light, and the driver's g
+     Car_2015_02899.jpg             As the two cars zip across the city, the sky is painted with hues of orange and pink, and the stars 
+     Cat_2015_03471.jpg             As the moon rises over the city, a cat stirs in the middle of the night, its fur ruffled by the gent
+     Cat_2015_03740.png             In a dimly lit alleyway, a lone figure stands frozen, their eyes fixed on the darkness, as if lost i
+     Chair_2015_04306.jpg           As the sun sets, a lone figure sits in a chair, their eyes fixed on the stars above, their gaze lost
+     Chair_2015_04409.png           In a dimly lit alleyway, a lone figure stands frozen, their eyes fixed on the darkness, as if lost i
+     Cup_2015_04829.jpg             In a dimly lit, dimly lit, dimly lit, dimly lit, dimly lit, dimly lit, dimly lit, dimly lit, dimly l
+     Cup_2015_04852.JPEG            In the dimly lit evening, a lone wine glass sits atop a small wooden table, its surface adorned with
+     Dog_2015_05388.jpg             In a dimly lit alleyway, a lone figure stands frozen, their eyes fixed on the darkness, as if lost i
+     Dog_2015_05566.jpg             As the sun dipped below the horizon, casting a warm glow over the sleepy town, a lone dog named Max 
+     Motorbike_2015_06153.JPEG      In a dark, stormy night, three motorcycles glide across the picture, their motorcycles swerving wild
+     Motorbike_2015_06198.png       As the car pulls into the parking lot, the driver's eyes scan the road, taking in the vibrant colors
+     People_2015_06669.JPEG         As the sun sets, the two people in the picture are both asleep, their faces a stark contrast to the 
+     People_2015_06707.jpg          As the night air clings to the person's skin, a warm glow emanates from the room, casting a golden l
+     Table_2015_07306.png           In a dimly lit alleyway, a lone figure stands frozen, their eyes fixed on the darkness, as if lost i
+     Table_2015_07322.png           As the sun sets, the two people in the picture are both asleep, their faces a stark contrast to the 
