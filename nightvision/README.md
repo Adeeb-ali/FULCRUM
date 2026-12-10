@@ -58,6 +58,11 @@ object list under it; `REPORT.md` has both.
 
 ### On the board
 
+![Night Vision on the FPGA](../showcase/nightvision/nightvision_before_after.jpg)
+
+Demo with voice: [nightvision_demo.mp4](../showcase/nightvision/nightvision_demo.mp4). All 24 cards and spoken descriptions: [showcase/nightvision/](../showcase/nightvision/).
+
+
 PYNQ-Z2, 24 ExDark test photos (2 per class), median per photo
 ([full report](results/board_exdark24_REPORT.md)):
 
@@ -143,6 +148,6 @@ python nightvision/eval/exdark_map.py              # the mAP table above (add --
 - **Zero-DCE++**: Li, Guo, Loy, *Learning to Enhance Low-Light Image via Zero-Reference Deep Curve Estimation*, TPAMI 2021;
   weights downloaded from the authors' repository at setup, not redistributed.
 - **ExDark**: Loh and Chan, *Getting to Know Low-light Images with The Exclusively Dark Dataset*, CVIU 2019;
-  research use; ExDark photos are not included in this repository (only scores).
+  non-commercial research use; the 24 board test photos appear only as results in `showcase/nightvision/`.
 - **SmolLM2-135M-Instruct**: Hugging Face, Apache-2.0, running on TinyChat-Z2.
 - **Speech**: Piper (GPL-3.0, used as a separate program), voice en_US-libritts_r-medium (LibriTTS-R, CC BY 4.0).
