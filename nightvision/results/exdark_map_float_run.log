@@ -1,0 +1,28 @@
+  200/2563 photos (11 s)
+  400/2563 photos (22 s)
+  600/2563 photos (32 s)
+  800/2563 photos (42 s)
+  1000/2563 photos (52 s)
+  1200/2563 photos (62 s)
+  1400/2563 photos (72 s)
+  1600/2563 photos (83 s)
+  1800/2563 photos (92 s)
+  2000/2563 photos (102 s)
+  2200/2563 photos (111 s)
+  2400/2563 photos (122 s)
+ExDark test photos: 2563   mAP@0.5, 12 classes, float (PyTorch originals) models
+
+class               dark        bright
+Bicycle             52.6          59.3
+Boat                28.5          37.5
+Bottle              46.0          48.2
+Bus                 70.7          69.4
+Car                 48.1          49.0
+Cat                 42.8          43.4
+Chair               36.4          36.0
+Cup                 30.4          29.3
+Dog                 52.2          53.6
+Motorbike           35.6          39.8
+People              57.9          59.1
+Table               13.0          13.3
+mAP                 42.9          44.8

@@ -1,0 +1,4 @@
+photos: 100
+brightening INT8 vs float: mean |error| 0.51 grey levels (of 255)
+detections (score >= 0.35): float 287, INT8 264, float boxes found again by INT8: 273 (95.1 %)
+PC numpy time per photo: brighten 0.16 s, detect 0.28 s

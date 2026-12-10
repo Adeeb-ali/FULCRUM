@@ -1,0 +1,16 @@
+ExDark test photos: 2563   mAP@0.5, 12 classes, float (PyTorch originals) models
+
+class               dark        bright
+Bicycle             52.6          59.3
+Boat                28.5          37.5
+Bottle              46.0          48.2
+Bus                 70.7          69.4
+Car                 48.1          49.0
+Cat                 42.8          43.4
+Chair               36.4          36.0
+Cup                 30.4          29.3
+Dog                 52.2          53.6
+Motorbike           35.6          39.8
+People              57.9          59.1
+Table               13.0          13.3
+mAP                 42.9          44.8

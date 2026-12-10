@@ -6,6 +6,7 @@ baselines/downloads/
 data/*
 !data/README.md
 .venv/
+.venv-train/
 __pycache__/
 *.pyc
 # results written next to inputs in samples/
@@ -17,3 +18,7 @@ samples/*_sound_AFTER_FULCRUM.wav
 samples/*_BEFORE_then_AFTER_10s.wav
 !data/get_data.sh
 .env
+
+# Night Vision: runs on ExDark photos stay local (third-party photos, research-use terms)
+nightvision/results/local_*/
+nightvision/models/dce_int8.npz

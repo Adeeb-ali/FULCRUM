@@ -1,0 +1,5 @@
+{
+ "dce_float_graph_vs_torch": 2.1516093942630654e-07,
+ "yolox_float_graph_vs_torch": 0.0008318018320245812,
+ "export_seconds": 104.82983231544495
+}

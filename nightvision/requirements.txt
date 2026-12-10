@@ -1,0 +1,16 @@
+# Night Vision - PC packages (Python 3.10). The board needs nothing extra (PYNQ 2.5 image).
+#   python3 -m venv .venv-nv && .venv-nv/bin/pip install -r nightvision/requirements.txt
+#
+# running (board mode): the same as the cleaner
+numpy>=1.21              # tested 2.2.6
+pillow>=9                # tested 12.3.0
+imageio-ffmpeg>=0.4      # demo video (bundled ffmpeg)
+pexpect>=4.8             # ssh / scp to the board
+piper-tts==1.9.0         # offline text-to-speech (GPL-3.0 program, called as a separate process)
+# building the INT8 models and scoring (export/, eval/)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.1               # tested 2.14.1+cpu, only to load the original checkpoints
+torchvision>=0.16
+gdown>=5                 # ExDark download from Google Drive
+# --pc mode only: the TinyChat-Z2 golden model needs the TinyChat-Z2 project and its own Python env
+#   (TINYLLM_DIR, NV_GOLDEN_PY; see nightvision/README.md)

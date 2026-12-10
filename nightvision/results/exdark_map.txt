@@ -1,0 +1,16 @@
+ExDark test photos: 2563   mAP@0.5, 12 classes, INT8 models (bit-exact with the FPGA)
+
+class               dark        bright  bright+clean
+Bicycle             50.1          58.2          50.0
+Boat                27.3          34.6          30.9
+Bottle              41.3          45.3          47.4
+Bus                 68.1          71.0          65.4
+Car                 44.8          48.5          45.1
+Cat                 35.8          38.6          40.5
+Chair               31.7          34.3          31.1
+Cup                 27.7          26.7          27.1
+Dog                 45.4          50.0          48.6
+Motorbike           32.2          37.7          31.7
+People              54.9          58.7          56.1
+Table               11.9          13.1          13.1
+mAP                 39.3          43.1          40.6
